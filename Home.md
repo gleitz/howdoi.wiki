@@ -28,6 +28,15 @@ Learn more about PySimpleGUI:
 Documentation - http://www.PySimpleGUI.org
 GitHub - http://www.PySimpleGUI.com
 
+### AREPL
+A real-time python scratchpad for VSCode. See https://github.com/Almenon/AREPL-vscode
+
+howdoi is a built-in function in AREPL - just call howdoi and pass in your query:
+
+```python
+howdoi('calculate fibbonaci in python') # AREPL will print out the result
+```
+
 
 # To do
 
