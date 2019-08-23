@@ -37,6 +37,12 @@ howdoi is a built-in function in AREPL - just call howdoi and pass in your query
 howdoi('calculate fibbonaci in python') # AREPL will print out the result
 ```
 
+### WebDoI
+A flask application that adds a beautiful frontend to the howdoi tool.
+
+Demo Site: https://howdoi.maxbridgland.com
+
+Source Code: https://github.com/M4cs/WebDoI
 
 # To do
 
